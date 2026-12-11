@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>AI Framework for Fallout: New Vegas.</b></p>
+<p align="center"><b>AI Framework for Fallout: New Vegas and Tale of Two Wastelands.</b></p>
 
 <p align="center">
   <a href="https://www.nexusmods.com/newvegas/mods/99233?tab=files"><img src="https://img.shields.io/badge/Download%20Dialectic-Nexus%20Mods-d98f40?style=for-the-badge" alt="Download Dialectic on Nexus Mods"></a>
