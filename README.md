@@ -8,7 +8,7 @@
 <p align="center"><b>AI Framework for Fallout: New Vegas and Tale of Two Wastelands.</b></p>
 
 <p align="center">
-  <a href="https://www.nexusmods.com/newvegas/mods/99233?tab=files"><img src="https://img.shields.io/badge/Download%20Dialectic-Nexus%20Mods-d98f40?style=for-the-badge" alt="Download Dialectic on Nexus Mods"></a>
+  <a href="https://www.nexusmods.com/newvegas/mods/99233?tab=files"><img src="https://img.shields.io/badge/Download%20DIALECTIC-Nexus%20Mods-d98f40?style=for-the-badge" alt="Download DIALECTIC on Nexus Mods"></a>
   <a href="https://dwemerdynamics.com/dialectic/installation/"><img src="https://img.shields.io/badge/Install%20guide-dwemerdynamics.com-555?style=for-the-badge" alt="Install guide"></a>
   <a href="https://discord.gg/NDn9qud2ug"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://www.patreon.com/DwemerDynamics"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
@@ -18,9 +18,9 @@
   <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest"><img src="assets/readme/download-dwemerdistro.png" alt="Download DwemerDistro" width="440"></a>
 </p>
 
-## What is Dialectic?
+## What is DIALECTIC?
 
-Dialectic is a powerful AI roleplay mod for Fallout: New Vegas and Tale of Two Wastelands. Any NPC can talk with you by voice or text, remember you and react to the world around them.
+DIALECTIC is a powerful AI roleplay mod for Fallout: New Vegas and Tale of Two Wastelands. Any NPC can talk with you by voice or text, remember you and react to the world around them.
 
 - **Talk your way.** Speak through a microphone or type in the in-game chatbox, in the Mojave or the Capital Wasteland.
 - **Wasteland characters.** Humans, ghouls, super mutants and robots join in automatically, grounded by their biographies, factions and SPECIAL.
@@ -32,11 +32,11 @@ Dialectic is a powerful AI roleplay mod for Fallout: New Vegas and Tale of Two W
 
 You need Fallout: New Vegas on Windows. Tale of Two Wastelands is supported but not required.
 
-1. **Install [DwemerDistro](https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest).** It runs the Dialectic server. Follow the [install guide](https://dwemerdynamics.com/dialectic/installation/).
-2. **Install the Dialectic server.** In the DwemerDistro **Quickstart**, click **Update Distro**, select **Dialectic**, click **Install Selected Mods**, then **Continue to Start Server**.
+1. **Install [DwemerDistro](https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest).** It runs the DIALECTIC server. Follow the [install guide](https://dwemerdynamics.com/dialectic/installation/).
+2. **Install the DIALECTIC server.** In the DwemerDistro **Quickstart**, click **Update Distro**, select **DIALECTIC**, click **Install Selected Mods**, then **Continue to Start Server**.
 3. **Set up your AI.** On the **Mods** page, click **DIALECTIC Webpage**. In the web Quickstart, paste an [OpenRouter](https://openrouter.ai/) key, pick your voice services and click **Save and Continue**.
 4. **Install the required mods.** Follow the [required mods list](https://dwemerdynamics.com/dialectic/installation/#RequiredMods), including xNVSE, JIP LN NVSE and the Mod Configuration Menu.
-5. **Install Dialectic and play.** Download the main Dialectic archive and the Custom INI archive from [Nexus Mods](https://www.nexusmods.com/newvegas/mods/99233?tab=files). Install both in Mod Organizer 2 with Custom INI after Dialectic, enable `Dialectic.esp`, then start the game.
+5. **Install DIALECTIC and play.** Download the main DIALECTIC archive and the Custom INI archive from [Nexus Mods](https://www.nexusmods.com/newvegas/mods/99233?tab=files). Install both in Mod Organizer 2 with Custom INI after DIALECTIC, enable `Dialectic.esp`, then start the game.
 
 ## Help
 
