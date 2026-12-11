@@ -18,6 +18,12 @@ guides shipped with the mod; edit them in place instead of duplicating them.
 - Use existing focused checks. Report build, package, deployment and in-game
   evidence separately. Keep generated binaries and local data out of PRs.
 
+## Releases
+
+- Every push or merge to `dev` publishes a beta GitHub pre-release. Every push or merge to `dialectic` publishes a normal release. That push or merge authorizes its release.
+- Assets are drop-in mod-manager ZIPs, each with one top folder and a `.sha256`: `DIALECTIC_X.Y.Z_BETA.zip` and `DIALECTIC_INI_CUSTOM_X.Y.Z_BETA.zip` for betas, `DIALECTIC.zip` and `DIALECTIC_INI_CUSTOM.zip` for releases.
+- Release notes list only player-facing changes. Dwemer maintainers follow the `dwemer-plugin-release` skill.
+
 ## Testing budget and shared test resources
 
 These rules keep one change from blocking every other change on the same machine.
